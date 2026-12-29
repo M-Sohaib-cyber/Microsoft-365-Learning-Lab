@@ -1,0 +1,46 @@
+# Credentials, secrets and token caches
+.env
+.env.*
+!.env.example
+!.env.template
+.credentials/
+.secrets/
+credentials.json
+credentials*.xml
+*.credential.clixml
+secrets.json
+tokens.json
+*.token
+.msal*
+
+# Private keys and certificate bundles
+*.key
+*.pem
+*.pfx
+*.p12
+*.ppk
+id_rsa
+id_ed25519
+id_ecdsa
+
+# Machine-specific configuration
+*.local.json
+*.local.yml
+*.local.yaml
+*.local.ps1
+*.local.psd1
+local.settings.json
+.vscode/settings.json
+
+# Logs, temporary files and editor backups
+*.log
+*.log.*
+*.tmp
+*.temp
+*.bak
+*.swp
+~$*
+*~
+Thumbs.db
+desktop.ini
+.DS_Store

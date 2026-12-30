@@ -501,4 +501,4 @@ All accessible introductory exercises were completed. Features that could not be
 
 ---
 
-[Previous — Module 06](Module-06-Users-Groups-Roles.md) · [Project home](../README.md)
+[Previous — Module 06](Module-06-Users-Groups-Roles.md) · [Project home](../README.md) · [Next — Module 08](../03-Intermediate-Labs/Module-08-Microsoft-Entra-ID.md)

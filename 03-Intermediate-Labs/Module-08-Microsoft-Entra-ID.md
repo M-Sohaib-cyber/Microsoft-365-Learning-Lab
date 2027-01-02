@@ -266,4 +266,4 @@ Remove only the two simulated objects created in this session.
 
 [Previous — Module 07](../02-Beginner-Labs/Module-07-Microsoft-365-Services.md) · [Intermediate labs](README.md) · [Project home](../README.md)
 
-Next planned module — **Module 09 — Authentication, MFA and SSPR**
+[Next — Module 09 — Authentication, MFA and SSPR](Module-09-Authentication-MFA-SSPR.md)

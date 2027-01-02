@@ -2,7 +2,7 @@
 
 A technical learning portfolio for IT support and Microsoft 365 administration. The labs follow common support tasks from inspecting a user account to investigating a service disruption.
 
-**Environment setup, all seven Beginner modules and Intermediate Module 08 are complete with documented limitations.** No licensed Microsoft 365 tenant was available. No production tenant administration was performed.
+**Environment setup, all seven Beginner modules and Intermediate Modules 08 and 09 are complete with documented limitations.** No licensed Microsoft 365 tenant was available. No production tenant administration was performed.
 
 **Started** 1 December 2026 · **Training budget** £0
 
@@ -21,6 +21,7 @@ Follow the links in order or open a lab to review its procedure, observations an
 | Beginner 06 | [Users, groups and administrative roles](./02-Beginner-Labs/Module-06-Users-Groups-Roles.md) | Assigned and removed a simulated Helpdesk Administrator role. Inspected sample Graph groups. Membership changes were unavailable. |
 | Beginner 07 | [Microsoft 365 services](./02-Beginner-Labs/Module-07-Microsoft-365-Services.md) | Inspected simulated mail flow, sharing, Teams policies and Conditional Access. A new audit search could not be verified. |
 | Intermediate 08 | [Microsoft Entra ID](./03-Intermediate-Labs/Module-08-Microsoft-Entra-ID.md) | Completed with documented limitations. Managed simulated identities and checked a Windows VM’s domain join. The sign-in cause remained unknown. User deletion was reported without a final list view. |
+| Intermediate 09 | [Authentication, MFA and SSPR](./03-Intermediate-Labs/Module-09-Authentication-MFA-SSPR.md) | Compared simulated authentication policies, investigated failures and restored baseline counts. Live MFA enforcement, SSPR and writeback were untested. |
 
 ## Practical skills and tools
 
@@ -39,7 +40,7 @@ Graph Explorer used Microsoft’s sample tenant, separate from CloudLab. Sample 
 
 ## Planned work
 
-The next planned lab is **Module 09 — Authentication, MFA and SSPR**. The section links below outline the remaining work.
+The next planned lab is **Module 10 — Exchange Online administration**. The section links below outline the remaining work.
 
 - [Intermediate labs](./03-Intermediate-Labs/README.md) — Explore service administration across Exchange Online, SharePoint and Teams through focused configuration and verification exercises.
 - [Advanced labs](./04-Advanced-Labs/README.md) — Investigate identity security, access policies and compliance controls. Module 21 is planned to cover email authentication configuration.
